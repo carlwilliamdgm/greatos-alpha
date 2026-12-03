@@ -6,8 +6,17 @@ Bienvenue sur le dépôt de distribution et de contrôle distant de **GreatOS (P
 
 ## 📦 Télécharger la Version Alpha
 
-- **Archive complète (Windows 10/11) :** [Télécharger GreatOS-Alpha-Privee-20261118.zip](https://github.com/carlwilliamdgm/greatos-alpha/releases/download/v1.0-alpha/GreatOS-Alpha-Privee-20261118.zip)
-- **Somme de contrôle SHA-256 :** [GreatOS-Alpha-Privee-20261118.zip.sha256](https://github.com/carlwilliamdgm/greatos-alpha/releases/download/v1.0-alpha/GreatOS-Alpha-Privee-20261118.zip.sha256)
+### GreatOS 1.1-alpha
+
+- **Archive complète (Windows 10/11) :** [Télécharger GreatOS-Alpha-Privee-20261203.zip](https://github.com/carlwilliamdgm/greatos-alpha/releases/download/v1.1-alpha/GreatOS-Alpha-Privee-20261203.zip)
+- **Somme de contrôle SHA-256 :** [GreatOS-Alpha-Privee-20261203.zip.sha256](https://github.com/carlwilliamdgm/greatos-alpha/releases/download/v1.1-alpha/GreatOS-Alpha-Privee-20261203.zip.sha256)
+- **SHA-256 :** `87aa6d428e2b9e73f7ad439d2ca498345ef7f14d846d8a9c2259cd40c599ed36`
+
+> Les installations antérieures doivent installer ce paquet 1.1 pour recevoir la nouvelle clé publique de contrôle distant. Vérifiez le SHA-256 avant extraction.
+
+### Version précédente
+
+La [release v1.0-alpha](https://github.com/carlwilliamdgm/greatos-alpha/releases/tag/v1.0-alpha) reste disponible.
 
 ---
 
@@ -21,7 +30,7 @@ Bienvenue sur le dépôt de distribution et de contrôle distant de **GreatOS (P
 
 ## ⚡ Démarrage Rapide
 
-1. Téléchargez l'archive `GreatOS-Alpha-Privee-20261118.zip`.
+1. Téléchargez l'archive `GreatOS-Alpha-Privee-20261203.zip`.
 2. Extrayez-la dans un dossier local (ex: `%LOCALAPPDATA%\GreatOS-Alpha`).
 3. Double-cliquez sur **`Setup.cmd`**.
 4. Suivez les instructions interactives (téléchargement transparent de Python 3.12, Node.js et dépendances).
