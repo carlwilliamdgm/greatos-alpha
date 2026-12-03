@@ -1,8 +1,11 @@
 {
-  "min_version": "1.0-alpha",
-  "latest_version": "1.0-alpha",
-  "download_url": "https://github.com/carlwilliamdgm/greatos-alpha/releases/download/v1.0-alpha/GreatOS-Alpha-Privee-20261118.zip",
-  "revoked_instances": [],
-  "kill_all": false,
-  "message": "Bienvenue dans l'Alpha Privée GreatOS. Système opérationnel."
+  "payload": {
+    "kill_all": false,
+    "revoked_instances": [],
+    "min_version": "1.0-alpha",
+    "latest_version": "1.1-alpha",
+    "download_url": "https://github.com/carlwilliamdgm/greatos-alpha/releases/download/v1.1-alpha/GreatOS-Alpha-Privee-20261203.zip",
+    "message": ""
+  },
+  "signature": "fXq2mJCooY9kwAbx0Q3pVyKZ2ptIecgz6oME8zql59lKB8RiEctiBaM6AcPDKf8uRPnwMSLv0oG+hrTLCZtWAg=="
 }
